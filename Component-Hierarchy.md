@@ -1,1 +1,3 @@
-Component Hierarchy
+**Component Hierarchy**
+
+**General**
