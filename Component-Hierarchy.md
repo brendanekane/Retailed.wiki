@@ -13,6 +13,27 @@
     * password input
     * login/sign up button (sign up requires no more information than session and uses the same modal)
 
+
+**Navbar**
+* Links Container
+  * About
+  * Help
+  * Dry Clean Only
+  * Sell
+  * My Grails
+  * Sign up/Sign In OR Account based on session status
+* Search Container (searching by specific item is a bonus feature)
+  * Search Bar
+  * Designer
+  * Outerware
+  * Tops
+  * Bottoms
+  * Footwear
+  * Sneakers
+  * Tailoring
+  * Accessories
+  * Grailed 101
+
 **Profile**
 * Navbar
 * Account Container
