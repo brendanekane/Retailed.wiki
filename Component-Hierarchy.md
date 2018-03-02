@@ -9,10 +9,6 @@
 **Session/New User**
 * Session Form Container
   * Session Form
-    * username input
-    * password input
-    * login/sign up button (sign up requires no more information than session and uses the same modal)
-
 
 **Navbar**
 * Links Container
@@ -21,7 +17,6 @@
   * Dry Clean Only
   * Sell
   * My Grails
-  * Sign up/Sign In OR Account based on session status
 * Search Container (searching by specific item is a bonus feature)
   * Search Bar
   * Designer
@@ -34,8 +29,18 @@
   * Accessories
   * Grailed 101
 
+**Homepage**
+* Articles Container
+  * Articles
+* Curated Lists Container
+  * Curated Lists
+* Search Bar Container (bonus)
+* Filters Container (bonus)
+* Feed Container
+  * Feed Index Container
+    * Feed Index Item
+
 **Profile**
-* Navbar
 * Account Container
   * User Container
     * avatar
@@ -56,19 +61,15 @@
       * Details Container
         * measurements
         * location
-        * social media links
+        * social media 
       * items for sale
     * Transactions Container
       * Purchases
       * Sales
     * Settings Container
-      * Edit Info Container
-        * name input
-        * email input
-        * location input
-        * weight input
-        * height input
+      * Settings Form
     * Notifications Container
       * offers/messages
       * price drops
       * dry clean only updates
+
