@@ -73,3 +73,19 @@
       * price drops
       * dry clean only updates
 
+**Item Page**
+* Item Container
+  * Photos Container
+    * Photos
+  * Listing Details Container
+    * Item Details Container
+      * Overview
+      * Description
+      * Shipping
+    * Seller Details Container
+      * Seller Widget
+  * Related Items Container
+    * Related Items
+  * Comments Container (not really even a bonus feature, very little comments occur on products in real life)
+    * Comments
+    
