@@ -14,9 +14,7 @@
 * DELETE /api/session
 
 # Frontend Routes
-* /  -  homepage, product index 
-* /login
-* /signup
-* /users/:id
-* /users/:id/products
-* /users/:id/:product_id
+* /  -  homepage, product index, login/signup modal
+* /:username
+* /products
+* /products/:product_id
