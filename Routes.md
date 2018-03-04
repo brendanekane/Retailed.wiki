@@ -16,5 +16,4 @@
 # Frontend Routes
 * /  -  homepage, product index, login/signup modal
 * /:username
-* /products
 * /products/:product_id
