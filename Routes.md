@@ -1,4 +1,4 @@
-#Backend Routes
+# Backend Routes
 ### Users
 * POST /api/users
 
@@ -12,3 +12,11 @@
 ### Session
 * POST /api/session
 * DELETE /api/session
+
+# Frontend Routes
+* /  -  homepage, product index 
+* /login
+* /signup
+* /users/:id
+* /users/:id/products
+* /users/:id/:product_id
