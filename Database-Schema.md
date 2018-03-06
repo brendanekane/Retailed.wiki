@@ -5,11 +5,11 @@
 | column           | data type | details
 | ---------------- |:---------:| -----------------------------:|
 | id               | integer  | not null, primary key          |
-| imageUrl         | string   | not null                       |
 | username         | string   | not null, indexed, unique      |
 | email            | string   | not null, indexed, unique      |
 | passwordDigest   | string   | not null                       |
 | sessionToken     | string   | not null                       |
+| imageUrl         | string   | not null                       |
 | createdAt        | datetime | not null                       |
 | updatedAt        | datetime | not null                       |
 
