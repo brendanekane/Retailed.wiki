@@ -5,45 +5,45 @@
 | column           | data type | details
 | ---------------- |:---------:| -----------------------------:|
 | id               | integer  | not null, primary key          |
-| image_url        | string   | not null                       |
+| imageUrl         | string   | not null                       |
 | username         | string   | not null, indexed, unique      |
 | email            | string   | not null, indexed, unique      |
-| password_digest  | string   | not null                       |
-| session_token    | string   | not null                       |
-| created_at       | datetime | not null                       |
-| updated_at       | datetime | not null                       |
+| passwordDigest   | string   | not null                       |
+| sessionToken     | string   | not null                       |
+| createdAt        | datetime | not null                       |
+| updatedAt        | datetime | not null                       |
 
 
 ### Products
 | column           | data type | details
 | ----------------- |:--------:| ------------------------------:|
 | id                | integer  | not null, primary key          |
-| user_id           | integer  | not null, foreign key, indexed |
+| userId            | integer  | not null, foreign key, indexed |
 | price             | float    | not null                       |
 | designer          | string   | not null                       |
 | name              | string   | not null                       |
-| clothing_type     | string   | not null                       |
+| clothingType      | string   | not null                       |
 | size              | string   | not null                       |
-| clothing_category | string   | not null                       |
-| created_at        | datetime | not null                       |
-| updated_at        | datetime | not null                       |
+| clothingCategory  | string   | not null                       |
+| createdAt         | datetime | not null                       |
+| updatedAt         | datetime | not null                       |
 
 
 ### Photos
 | column           | data type | details
 | ---------- |:--------:| ------------------------------:|
 | id         | integer  | not null, primary key          |
-| product_id | integer  | not null, foreign key, indexed |
-| image_url  | string   | not null                       |
-| created_at | datetime | not null                       |
-| updated_at | datetime | not null                       |
+| productId  | integer  | not null, foreign key, indexed |
+| imageUrl   | string   | not null                       |
+| createdAt  | datetime | not null                       |
+| updatedAt  | datetime | not null                       |
 
 
 ### Likes
 | column           | data type | details
 | ---------- |:--------:| ------------------------------:|
 | id         | integer  | not null, primary key          |
-| user_id    | integer  | not null, foreign key, indexed |
-| product_id | integer  | not null, foreign key, indexed |
-| created_at | datetime | not null                       |
-| updated_at | datetime | not null                       |
+| userId     | integer  | not null, foreign key, indexed |
+| productId  | integer  | not null, foreign key, indexed |
+| createdAt  | datetime | not null                       |
+| updatedAt  | datetime | not null                       |
