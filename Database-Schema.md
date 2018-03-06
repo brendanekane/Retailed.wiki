@@ -5,7 +5,7 @@
 | column           | data type | details
 | ---------------- |:---------:| -----------------------------:|
 | id               | integer  | not null, primary key          |
-| photo_id         | integer  | not null, foreign key, indexed |
+| image_url        | string   | not null                       |
 | username         | string   | not null, indexed, unique      |
 | email            | string   | not null, indexed, unique      |
 | password_digest  | string   | not null                       |
@@ -19,7 +19,7 @@
 | ----------------- |:--------:| ------------------------------:|
 | id                | integer  | not null, primary key          |
 | user_id           | integer  | not null, foreign key, indexed |
-| price             | integer  | not null                       |
+| price             | float    | not null                       |
 | designer          | string   | not null                       |
 | name              | string   | not null                       |
 | clothing_type     | string   | not null                       |
@@ -33,7 +33,7 @@
 | column           | data type | details
 | ---------- |:--------:| ------------------------------:|
 | id         | integer  | not null, primary key          |
-| product_id | integer  | optional, foreign key, indexed |
+| product_id | integer  | not null, foreign key, indexed |
 | image_url  | string   | not null                       |
 | created_at | datetime | not null                       |
 | updated_at | datetime | not null                       |
