@@ -4,13 +4,13 @@
        1: {
          id: 1,
          email: "first_user@gmail.com",
-         photo_id: 5,
+         image_url: "image url from paperclip",
          product_ids: []
        }
        3: {
          id: 3,
          email: "brendanekane@gmail.com",
-         photo_id: 6,
+         image_url: "image url from paperclip",
          product_ids: [1, 3]
        }
      }
