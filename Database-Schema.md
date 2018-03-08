@@ -25,6 +25,7 @@
 | clothingType      | string   | not null                       |
 | size              | string   | not null                       |
 | clothingCategory  | string   | not null                       |
+| likes             | integer  | not null                       |
 | createdAt         | datetime | not null                       |
 | updatedAt         | datetime | not null                       |
 
