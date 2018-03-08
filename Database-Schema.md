@@ -1,7 +1,7 @@
 # Schema
 
 
-### Users
+### users
 | column           | data type | details
 | ---------------- |:---------:| -----------------------------:|
 | id               | integer  | not null, primary key          |
@@ -14,7 +14,7 @@
 | updated_at       | datetime | not null                       |
 
 
-### Products
+### products
 | column           | data type | details
 | ----------------- |:--------:| ------------------------------:|
 | id                | integer  | not null, primary key          |
@@ -30,7 +30,7 @@
 | updated_at        | datetime | not null                       |
 
 
-### Photos
+### product_photos
 | column           | data type | details
 | ---------- |:--------:| ------------------------------:|
 | id         | integer  | not null, primary key          |
@@ -40,7 +40,7 @@
 | updated_at | datetime | not null                       |
 
 
-### Likes
+### likes
 | column           | data type | details
 | ---------- |:--------:| ------------------------------:|
 | id         | integer  | not null, primary key          |
