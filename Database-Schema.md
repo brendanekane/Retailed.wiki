@@ -33,7 +33,7 @@
 | column           | data type | details
 | ---------- |:--------:| ------------------------------:|
 | id         | integer  | not null, primary key          |
-| productId  | integer  | not null, foreign key, indexed |
+| productId  | integer  | optional, foreign key, indexed |
 | imageUrl   | string   | not null                       |
 | createdAt  | datetime | not null                       |
 | updatedAt  | datetime | not null                       |
