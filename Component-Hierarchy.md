@@ -2,13 +2,17 @@
 
 **General**
 * App
-  * Navbar
-  * Homepage
-  * Footer
+  * Navbar Container
+  * Greeting Container
+  * Homepage Container
+  * Profile Container
+  * Sell Form Container
+  * Cart Index Container
 
 **Session/New User**
-* Session Form Container
+* Signup Form Container
   * Session Form
+
 
 **Navbar**
 * Links Container
